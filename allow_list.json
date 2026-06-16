@@ -69,6 +69,21 @@
             "name": "FC_Milltina_ver1.01",
             "hash": "1c6cb572ffa0e7a903afb8164e329c443232110204dbb6f63ae26ea460824e18",
             "product_id": "6538026"
+        },
+        {
+            "name": "Kikyo 1.04",
+            "hash": "6ebb3bca05ab9e7ec6e2b1fc1a36055b8d18213f09d0c1f6566579e6ccb62432",
+            "product_id": "3681787"
+        },
+        {
+            "name": "Mafuyu 1.0.7",
+            "hash": "9df0f2d186d7614f1fc1fbebf30b6ae4c681d8a5ec552b53da2eec2c4ba73b1d",
+            "product_id": "5007531"
+        },
+        {
+            "name": "Shinano 1.02",
+            "hash": "7a386ec9ae984e890c6c438d811645a4a6a46bf6e6937d1f110aacd30bac81a9",
+            "product_id": "6106863"
         }
     ]
 }

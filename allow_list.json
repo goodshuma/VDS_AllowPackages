@@ -84,6 +84,11 @@
             "name": "Shinano 1.02",
             "hash": "7a386ec9ae984e890c6c438d811645a4a6a46bf6e6937d1f110aacd30bac81a9",
             "product_id": "6106863"
+        },
+        {
+            "name": "Nemesis_Full_ver_2.0.3",
+            "hash": "a7c921e1f79dc94ce367f5589a3789a962be32c977906257f0fc9ab1f6252441",
+            "product_id": "5986971"
         }
     ]
 }

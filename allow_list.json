@@ -99,6 +99,11 @@
             "name": "kaguya 1.06",
             "hash": "17381ad0e1cb553b2c8a5e3b8caced33ad3b8590fbd3b845ee160e1f33b1392c",
             "product_id": "8562330"
+        },
+        {
+            "name": "kaguya 1.07",
+            "hash": "d504fd38adeb84bd471314a9a64dbade8e012a86550d9864f0e45a05be809d26",
+            "product_id": "8562330"
         }
     ]
 }

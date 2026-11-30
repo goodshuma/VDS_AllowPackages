@@ -104,6 +104,11 @@
             "name": "kaguya 1.07",
             "hash": "d504fd38adeb84bd471314a9a64dbade8e012a86550d9864f0e45a05be809d26",
             "product_id": "8562330"
+        },
+        {
+            "name": "Salt_v1.0.1",
+            "hash": "ecdaa7683c8a7ec17a662bd05d8f435e3e636f14c1b27ab6eca8d648f63caa04",
+            "product_id": "8962830"
         }
     ]
 }

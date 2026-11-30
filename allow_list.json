@@ -109,6 +109,11 @@
             "name": "Salt_v1.0.1",
             "hash": "ecdaa7683c8a7ec17a662bd05d8f435e3e636f14c1b27ab6eca8d648f63caa04",
             "product_id": "8962830"
+        },
+        {
+            "name": "Cian_PC_v1_2_3",
+            "hash": "7388d261081a257b4d5dc592c03d7d800aec2392b5f11a9e4c58157526e689b1",
+            "product_id": "5482062"
         }
     ]
 }
